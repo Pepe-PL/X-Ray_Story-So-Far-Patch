@@ -1,6 +1,6 @@
 # X-Ray: Story So Far (AI Recap), a KOReader user patch
 
-[Polski](README.pl.md)
+[Polskie README](README.pl.md)
 
 A [KOReader user patch](https://github.com/koreader/koreader/wiki/User-patches) that adds a **spoiler-free AI recap of the story up to your current page** to the [X-Ray plugin](https://github.com/ultimatejimmy/xray.koplugin). You install it once, it doesn't change any of the plugin's files, and it keeps working after plugin updates.
 
