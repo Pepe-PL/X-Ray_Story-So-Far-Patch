@@ -13,7 +13,7 @@
 
 [![Download the patch](https://img.shields.io/badge/⬇_Download-2--xray--story--so--far.lua-2ea44f?style=for-the-badge)](https://raw.githubusercontent.com/Pepe-PL/X-Ray_Story-So-Far-Patch/main/2-xray-story-so-far.lua)
 
-**English** · [Polski](README.pl.md)
+**English** · [Polskie README](README.pl.md)
 
 [Features](#-features) · [Installation](#-installation) · [Settings](#️-settings) · [FAQ](#-faq) · [Compatibility](#-compatibility-and-limitations) · [Development](#-development)
 
