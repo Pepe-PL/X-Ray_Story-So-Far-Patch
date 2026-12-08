@@ -1,0 +1,88 @@
+msgid ""
+msgstr ""
+"Language-Team: Italian\n"
+"Language: it\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "menu_plot_recap"
+msgstr "La storia finora (riassunto IA)"
+
+msgid "menu_plot_recap_settings"
+msgstr "La storia finora (riassunto IA)"
+
+msgid "plot_recap_auto_about"
+msgstr "Quando apri un libro (o riattivi il dispositivo) dopo una lunga pausa, X-Ray ti propone un breve riassunto IA della storia fino al punto in cui ti eri fermato.\n\nNulla viene inviato all'IA senza il tuo consenso. Ogni riassunto usa [B]una[/B] chiamata all'API IA."
+
+msgid "plot_recap_auto_after_1_day"
+msgstr "Dopo 1 giorno di pausa"
+
+msgid "plot_recap_auto_after_days"
+msgstr "Dopo %d giorni di pausa"
+
+msgid "plot_recap_auto_notice"
+msgstr "Quando torni a un libro dopo una pausa di almeno %d giorni, X-Ray ti propone un breve riassunto IA della storia finora. Nulla viene inviato all'IA senza il tuo consenso.\n\nPer modificarlo o disattivarlo, vai a:\n%s"
+
+msgid "plot_recap_auto_notice_change"
+msgstr "Modifica impostazione"
+
+msgid "plot_recap_auto_off"
+msgstr "Mai (solo dal menu)"
+
+msgid "plot_recap_auto_title"
+msgstr "Proponi riassunto dopo una pausa"
+
+msgid "plot_recap_generating"
+msgstr "Sto scrivendo la storia finora…"
+
+msgid "plot_recap_length_about"
+msgstr "Determina la lunghezza del riassunto IA. I riassunti più lunghi coprono più trame secondarie ma richiedono un po' più di tempo."
+
+msgid "plot_recap_length_long"
+msgstr "Dettagliato (6-8 paragrafi)"
+
+msgid "plot_recap_length_medium"
+msgstr "Medio (3-4 paragrafi)"
+
+msgid "plot_recap_length_short"
+msgstr "Breve (1 paragrafo)"
+
+msgid "plot_recap_length_title"
+msgstr "Lunghezza del riassunto"
+
+msgid "plot_recap_no_text"
+msgstr "Impossibile leggere il testo di questo libro da riassumere."
+
+msgid "plot_recap_offer_disable"
+msgstr "Non chiedere più"
+
+msgid "plot_recap_offer_no"
+msgstr "No, grazie"
+
+msgid "plot_recap_offer_text"
+msgstr "Non leggi questo libro da %d giorni. Vuoi un breve riassunto della storia finora?"
+
+msgid "plot_recap_offer_title"
+msgstr "Bentornato!"
+
+msgid "plot_recap_offer_yes"
+msgstr "Mostra riassunto"
+
+msgid "plot_recap_position"
+msgstr "Fino a pagina %d di %d"
+
+msgid "plot_recap_position_short"
+msgstr "Fino a pagina %d"
+
+msgid "plot_recap_regenerate"
+msgstr "Rigenera"
+
+msgid "plot_recap_text_only_note"
+msgstr "Suggerimento: scarica i dati X-Ray di questo libro, così il riassunto userà l'intera cronologia dei capitoli e non solo le pagine lette più di recente."
+
+msgid "plot_recap_title"
+msgstr "La storia finora"
+
+msgid "plot_recap_too_early"
+msgstr "Hai appena iniziato questo libro. Non c'è ancora niente da riassumere."
+

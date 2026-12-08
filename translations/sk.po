@@ -1,0 +1,88 @@
+msgid ""
+msgstr ""
+"Language-Team: Slovak\n"
+"Language: sk\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "menu_plot_recap"
+msgstr "Dej doteraz (zhrnutie AI)"
+
+msgid "menu_plot_recap_settings"
+msgstr "Dej doteraz (zhrnutie AI)"
+
+msgid "plot_recap_auto_about"
+msgstr "Keď otvoríte knihu (alebo zobudíte čítačku) po dlhšej prestávke v čítaní, X-Ray ponúkne krátke zhrnutie deja pomocou AI až po miesto, kde ste skončili.\n\nBez vášho súhlasu sa nič neodosiela. Každé zhrnutie spotrebuje [B]jedno[/B] volanie AI API."
+
+msgid "plot_recap_auto_after_1_day"
+msgstr "Po 1 dni prestávky"
+
+msgid "plot_recap_auto_after_days"
+msgstr "Po %d dňoch prestávky"
+
+msgid "plot_recap_auto_notice"
+msgstr "Keď sa ku knihe vrátite po prestávke %d a viac dní, X-Ray ponúkne krátke zhrnutie doterajšieho deja pomocou AI. Bez vášho súhlasu sa nič neodosiela.\n\nZmeniť alebo vypnúť to môžete v:\n%s"
+
+msgid "plot_recap_auto_notice_change"
+msgstr "Zmeniť nastavenie"
+
+msgid "plot_recap_auto_off"
+msgstr "Nikdy (len z ponuky)"
+
+msgid "plot_recap_auto_title"
+msgstr "Ponúknuť zhrnutie po prestávke"
+
+msgid "plot_recap_generating"
+msgstr "Píšem zhrnutie doterajšieho deja…"
+
+msgid "plot_recap_length_about"
+msgstr "Určuje dĺžku zhrnutia AI. Dlhšie zhrnutia pokrývajú viac vedľajších línií, ale generujú sa o niečo dlhšie."
+
+msgid "plot_recap_length_long"
+msgstr "Podrobné (6-8 odsekov)"
+
+msgid "plot_recap_length_medium"
+msgstr "Stredné (3-4 odseky)"
+
+msgid "plot_recap_length_short"
+msgstr "Krátke (1 odsek)"
+
+msgid "plot_recap_length_title"
+msgstr "Dĺžka zhrnutia"
+
+msgid "plot_recap_no_text"
+msgstr "Z tejto knihy sa nepodarilo načítať žiadny text na zhrnutie."
+
+msgid "plot_recap_offer_disable"
+msgstr "Už sa nepýtať"
+
+msgid "plot_recap_offer_no"
+msgstr "Nie, ďakujem"
+
+msgid "plot_recap_offer_text"
+msgstr "Túto knihu ste nečítali %d dní. Chcete krátke zhrnutie doterajšieho deja?"
+
+msgid "plot_recap_offer_title"
+msgstr "Vitajte späť!"
+
+msgid "plot_recap_offer_yes"
+msgstr "Zobraziť zhrnutie"
+
+msgid "plot_recap_position"
+msgstr "Po stranu %d z %d"
+
+msgid "plot_recap_position_short"
+msgstr "Po stranu %d"
+
+msgid "plot_recap_regenerate"
+msgstr "Vygenerovať znova"
+
+msgid "plot_recap_text_only_note"
+msgstr "Tip: stiahnite údaje X-Ray pre túto knihu, aby zhrnutie využilo celú časovú os kapitol, nielen naposledy prečítané strany."
+
+msgid "plot_recap_title"
+msgstr "Dej doteraz"
+
+msgid "plot_recap_too_early"
+msgstr "Túto knihu ste práve začali čítať. Zatiaľ nie je čo zhrnúť."
+

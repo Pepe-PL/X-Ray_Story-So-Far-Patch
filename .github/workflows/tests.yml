@@ -1,0 +1,92 @@
+name: Tests
+
+# Runs the patch against the latest X-Ray plugin on every push and pull
+# request, and once a week, so an update of the plugin that breaks the patch
+# is noticed even when this repository does not change.
+on:
+  push:
+    branches: ['**']
+  pull_request:
+  schedule:
+    - cron: '23 5 * * 1'   # Mondays, 05:23 UTC
+  workflow_dispatch:
+    inputs:
+      xray_ref:
+        description: 'X-Ray plugin branch or tag to test against (empty = default branch)'
+        required: false
+        default: ''
+
+jobs:
+  test:
+    name: Lint and tests against the latest X-Ray plugin
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Check embedded translations
+        run: python3 tools/embed_translations.py --check
+
+      - name: Install Luacheck
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq lua-check
+
+      - name: Luacheck (patch, all warnings)
+        run: luacheck 2-xray-story-so-far.lua
+
+      - name: Luacheck (tests, undefined globals)
+        run: luacheck spec tools --only 113
+
+      - name: Download the X-Ray plugin
+        env:
+          XRAY_UPSTREAM_REF: ${{ github.event.inputs.xray_ref }}
+        run: |
+          tools/fetch_upstream.sh | tee upstream.txt
+          echo "Tested against: $(cat upstream.txt)" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Download KOReader (for its bundled LuaJIT)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          url=$(curl -fsSL -H "Authorization: Bearer $GH_TOKEN" \
+            https://api.github.com/repos/koreader/koreader/releases/latest \
+            | jq -r '.assets[].browser_download_url | select(test("x86_64.*\\.AppImage$"))' | head -n1)
+          if [ -z "$url" ]; then echo "No KOReader x86_64 AppImage found"; exit 1; fi
+          echo "Using $url"
+          curl -fsSL -o koreader.AppImage "$url"
+          chmod +x koreader.AppImage
+          ./koreader.AppImage --appimage-extract > /dev/null
+          test -x squashfs-root/usr/lib/koreader/luajit
+
+      # Each spec file runs on its own with a time limit, so one hanging file
+      # is reported by name instead of stalling the whole job.
+      - name: Run tests
+        timeout-minutes: 15
+        run: |
+          set +e
+          export SQUASHFS_ROOT="$PWD/squashfs-root"
+          export SPEC_VERBOSE=1
+          specs=$(grep -o '"spec/[^"]*_spec\.lua"' tools/spec_runner.lua | tr -d '"')
+          failed=()
+          for s in $specs; do
+            echo "::group::$s"
+            timeout 120 stdbuf -oL -eL ./squashfs-root/usr/lib/koreader/luajit tools/spec_runner.lua "$s"
+            rc=$?
+            echo "::endgroup::"
+            if [ $rc -eq 124 ]; then
+              echo "::error::$s timed out after 120 s"
+              failed+=("$s (timeout)")
+            elif [ $rc -ne 0 ]; then
+              echo "::error::$s failed"
+              failed+=("$s")
+            fi
+          done
+          if [ ${#failed[@]} -gt 0 ]; then
+            echo "Failed spec files:"
+            printf '  - %s\n' "${failed[@]}"
+            echo "If the X-Ray plugin changed, the patch may need an update." >> "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi
+          echo "All spec files passed."

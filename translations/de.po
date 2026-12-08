@@ -1,0 +1,88 @@
+msgid ""
+msgstr ""
+"Language-Team: German\n"
+"Language: de\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "menu_plot_recap"
+msgstr "Bisherige Handlung (KI-Rückblick)"
+
+msgid "menu_plot_recap_settings"
+msgstr "Bisherige Handlung (KI-Rückblick)"
+
+msgid "plot_recap_auto_about"
+msgstr "Wenn du ein Buch nach längerer Lesepause öffnest (oder dein Gerät aufweckst), bietet X-Ray eine kurze KI-Zusammenfassung der Handlung bis zu deiner Stelle an.\n\nEs wird nichts an die KI gesendet, solange du nicht zustimmst. Jeder Rückblick verbraucht [B]einen[/B] KI-API-Aufruf."
+
+msgid "plot_recap_auto_after_1_day"
+msgstr "Nach 1 Tag Pause"
+
+msgid "plot_recap_auto_after_days"
+msgstr "Nach %d Tagen Pause"
+
+msgid "plot_recap_auto_notice"
+msgstr "Wenn du nach einer Pause von mindestens %d Tagen zu einem Buch zurückkehrst, bietet X-Ray einen kurzen KI-Rückblick auf die bisherige Handlung an. Es wird nichts an die KI gesendet, solange du nicht zustimmst.\n\nÄndern oder ausschalten kannst du das unter:\n%s"
+
+msgid "plot_recap_auto_notice_change"
+msgstr "Einstellung ändern"
+
+msgid "plot_recap_auto_off"
+msgstr "Nie (nur über das Menü)"
+
+msgid "plot_recap_auto_title"
+msgstr "Rückblick nach Pause anbieten"
+
+msgid "plot_recap_generating"
+msgstr "Die bisherige Handlung wird zusammengefasst…"
+
+msgid "plot_recap_length_about"
+msgstr "Legt fest, wie lang der KI-Rückblick ist. Längere Rückblicke decken mehr Nebenhandlungen ab, brauchen aber etwas länger."
+
+msgid "plot_recap_length_long"
+msgstr "Ausführlich (6-8 Absätze)"
+
+msgid "plot_recap_length_medium"
+msgstr "Mittel (3-4 Absätze)"
+
+msgid "plot_recap_length_short"
+msgstr "Kurz (1 Absatz)"
+
+msgid "plot_recap_length_title"
+msgstr "Länge des Rückblicks"
+
+msgid "plot_recap_no_text"
+msgstr "Aus diesem Buch konnte kein Text zum Zusammenfassen gelesen werden."
+
+msgid "plot_recap_offer_disable"
+msgstr "Nicht mehr fragen"
+
+msgid "plot_recap_offer_no"
+msgstr "Nein danke"
+
+msgid "plot_recap_offer_text"
+msgstr "Du hast dieses Buch seit %d Tagen nicht gelesen. Möchtest du einen kurzen Rückblick auf die bisherige Handlung?"
+
+msgid "plot_recap_offer_title"
+msgstr "Willkommen zurück!"
+
+msgid "plot_recap_offer_yes"
+msgstr "Rückblick anzeigen"
+
+msgid "plot_recap_position"
+msgstr "Bis Seite %d von %d"
+
+msgid "plot_recap_position_short"
+msgstr "Bis Seite %d"
+
+msgid "plot_recap_regenerate"
+msgstr "Neu erstellen"
+
+msgid "plot_recap_text_only_note"
+msgstr "Tipp: Lade die X-Ray-Daten für dieses Buch, damit der Rückblick die komplette Kapitel-Zeitleiste nutzt und nicht nur die zuletzt gelesenen Seiten."
+
+msgid "plot_recap_title"
+msgstr "Bisherige Handlung"
+
+msgid "plot_recap_too_early"
+msgstr "Du hast gerade erst mit diesem Buch begonnen. Es gibt noch nichts zusammenzufassen."
+

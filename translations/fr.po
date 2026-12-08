@@ -1,0 +1,88 @@
+msgid ""
+msgstr ""
+"Language-Team: French\n"
+"Language: fr\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "menu_plot_recap"
+msgstr "L'histoire jusqu'ici (résumé IA)"
+
+msgid "menu_plot_recap_settings"
+msgstr "L'histoire jusqu'ici (résumé IA)"
+
+msgid "plot_recap_auto_about"
+msgstr "Lorsque vous ouvrez un livre (ou réveillez votre liseuse) après une longue pause, X-Ray propose un court résumé IA de l'histoire jusqu'à l'endroit où vous vous êtes arrêté.\n\nRien n'est envoyé à l'IA sans votre accord. Chaque résumé utilise [B]un[/B] appel à l'API IA."
+
+msgid "plot_recap_auto_after_1_day"
+msgstr "Après 1 jour d'absence"
+
+msgid "plot_recap_auto_after_days"
+msgstr "Après %d jours d'absence"
+
+msgid "plot_recap_auto_notice"
+msgstr "Lorsque vous revenez à un livre après une pause d'au moins %d jours, X-Ray propose un court résumé IA de l'histoire jusqu'ici. Rien n'est envoyé à l'IA sans votre accord.\n\nPour modifier ou désactiver cette option, allez dans :\n%s"
+
+msgid "plot_recap_auto_notice_change"
+msgstr "Modifier le réglage"
+
+msgid "plot_recap_auto_off"
+msgstr "Jamais (menu uniquement)"
+
+msgid "plot_recap_auto_title"
+msgstr "Proposer un résumé après une pause"
+
+msgid "plot_recap_generating"
+msgstr "Rédaction du résumé de l'histoire…"
+
+msgid "plot_recap_length_about"
+msgstr "Définit la longueur du résumé IA. Les résumés plus longs couvrent davantage d'intrigues secondaires mais prennent un peu plus de temps."
+
+msgid "plot_recap_length_long"
+msgstr "Détaillé (6-8 paragraphes)"
+
+msgid "plot_recap_length_medium"
+msgstr "Moyen (3-4 paragraphes)"
+
+msgid "plot_recap_length_short"
+msgstr "Court (1 paragraphe)"
+
+msgid "plot_recap_length_title"
+msgstr "Longueur du résumé"
+
+msgid "plot_recap_no_text"
+msgstr "Impossible de lire le texte de ce livre pour le résumer."
+
+msgid "plot_recap_offer_disable"
+msgstr "Ne plus demander"
+
+msgid "plot_recap_offer_no"
+msgstr "Non merci"
+
+msgid "plot_recap_offer_text"
+msgstr "Vous n'avez pas lu ce livre depuis %d jours. Voulez-vous un court résumé de l'histoire jusqu'ici ?"
+
+msgid "plot_recap_offer_title"
+msgstr "Bon retour !"
+
+msgid "plot_recap_offer_yes"
+msgstr "Afficher le résumé"
+
+msgid "plot_recap_position"
+msgstr "Jusqu'à la page %d sur %d"
+
+msgid "plot_recap_position_short"
+msgstr "Jusqu'à la page %d"
+
+msgid "plot_recap_regenerate"
+msgstr "Régénérer"
+
+msgid "plot_recap_text_only_note"
+msgstr "Astuce : récupérez les données X-Ray de ce livre pour que le résumé utilise toute la chronologie des chapitres, et pas seulement les dernières pages lues."
+
+msgid "plot_recap_title"
+msgstr "L'histoire jusqu'ici"
+
+msgid "plot_recap_too_early"
+msgstr "Vous venez à peine de commencer ce livre. Il n'y a encore rien à résumer."
+

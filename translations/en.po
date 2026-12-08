@@ -1,0 +1,88 @@
+msgid ""
+msgstr ""
+"Language-Team: English\n"
+"Language: en\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "menu_plot_recap"
+msgstr "Story So Far (AI Recap)"
+
+msgid "menu_plot_recap_settings"
+msgstr "Story So Far (AI Recap)"
+
+msgid "plot_recap_auto_about"
+msgstr "When you open a book (or wake your device) after not reading it for a while, X-Ray offers a short AI recap of the story up to where you stopped.\n\nNothing is sent to the AI unless you accept. Each recap uses [B]one[/B] AI API call."
+
+msgid "plot_recap_auto_after_1_day"
+msgstr "After 1 day away"
+
+msgid "plot_recap_auto_after_days"
+msgstr "After %d days away"
+
+msgid "plot_recap_auto_notice"
+msgstr "When you return to a book after a break of %d days or more, X-Ray offers a short AI recap of the story so far. Nothing is sent to the AI unless you accept.\n\nTo change this or turn it off, go to:\n%s"
+
+msgid "plot_recap_auto_notice_change"
+msgstr "Change setting"
+
+msgid "plot_recap_auto_off"
+msgstr "Never (menu only)"
+
+msgid "plot_recap_auto_title"
+msgstr "Offer Recap After a Break"
+
+msgid "plot_recap_generating"
+msgstr "Writing the story so far…"
+
+msgid "plot_recap_length_about"
+msgstr "Controls how long the AI plot recap is. Longer recaps cover more side plots but take a bit longer to generate."
+
+msgid "plot_recap_length_long"
+msgstr "Detailed (6-8 paragraphs)"
+
+msgid "plot_recap_length_medium"
+msgstr "Medium (3-4 paragraphs)"
+
+msgid "plot_recap_length_short"
+msgstr "Short (1 paragraph)"
+
+msgid "plot_recap_length_title"
+msgstr "Recap Length"
+
+msgid "plot_recap_no_text"
+msgstr "Could not read any text from this book to summarize."
+
+msgid "plot_recap_offer_disable"
+msgstr "Don't ask again"
+
+msgid "plot_recap_offer_no"
+msgstr "No thanks"
+
+msgid "plot_recap_offer_text"
+msgstr "You haven't read this book for %d days. Want a quick recap of the story so far?"
+
+msgid "plot_recap_offer_title"
+msgstr "Welcome back!"
+
+msgid "plot_recap_offer_yes"
+msgstr "Show recap"
+
+msgid "plot_recap_position"
+msgstr "Up to page %d of %d"
+
+msgid "plot_recap_position_short"
+msgstr "Up to page %d"
+
+msgid "plot_recap_regenerate"
+msgstr "Regenerate"
+
+msgid "plot_recap_text_only_note"
+msgstr "Tip: fetch X-Ray data for this book to give the recap the full chapter timeline, not just the most recent pages."
+
+msgid "plot_recap_title"
+msgstr "Story So Far"
+
+msgid "plot_recap_too_early"
+msgstr "You have only just started this book. There is nothing to recap yet."
+

@@ -1,0 +1,88 @@
+msgid ""
+msgstr ""
+"Language-Team: Russian\n"
+"Language: ru\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "menu_plot_recap"
+msgstr "Сюжет до текущего места (пересказ ИИ)"
+
+msgid "menu_plot_recap_settings"
+msgstr "Сюжет до текущего места (пересказ ИИ)"
+
+msgid "plot_recap_auto_about"
+msgstr "Когда вы открываете книгу (или выводите устройство из сна) после долгого перерыва в чтении, X-Ray предложит краткий пересказ сюжета от ИИ до того места, где вы остановились.\n\nБез вашего согласия ничего не отправляется ИИ. Каждый пересказ использует [B]один[/B] запрос к API ИИ."
+
+msgid "plot_recap_auto_after_1_day"
+msgstr "После 1 дня перерыва"
+
+msgid "plot_recap_auto_after_days"
+msgstr "После перерыва (дней: %d)"
+
+msgid "plot_recap_auto_notice"
+msgstr "Если вы вернётесь к книге после перерыва от %d дн., X-Ray предложит краткий пересказ сюжета от ИИ до текущего места. Без вашего согласия ничего не отправляется ИИ.\n\nИзменить или отключить это можно здесь:\n%s"
+
+msgid "plot_recap_auto_notice_change"
+msgstr "Изменить настройку"
+
+msgid "plot_recap_auto_off"
+msgstr "Никогда (только из меню)"
+
+msgid "plot_recap_auto_title"
+msgstr "Предлагать пересказ после перерыва"
+
+msgid "plot_recap_generating"
+msgstr "Пишу пересказ сюжета…"
+
+msgid "plot_recap_length_about"
+msgstr "Определяет длину пересказа ИИ. Более длинные пересказы охватывают больше побочных линий, но создаются немного дольше."
+
+msgid "plot_recap_length_long"
+msgstr "Подробный (6-8 абзацев)"
+
+msgid "plot_recap_length_medium"
+msgstr "Средний (3-4 абзаца)"
+
+msgid "plot_recap_length_short"
+msgstr "Краткий (1 абзац)"
+
+msgid "plot_recap_length_title"
+msgstr "Длина пересказа"
+
+msgid "plot_recap_no_text"
+msgstr "Не удалось прочитать текст этой книги для пересказа."
+
+msgid "plot_recap_offer_disable"
+msgstr "Больше не спрашивать"
+
+msgid "plot_recap_offer_no"
+msgstr "Нет, спасибо"
+
+msgid "plot_recap_offer_text"
+msgstr "Вы не открывали эту книгу уже %d дн. Хотите краткий пересказ сюжета до текущего места?"
+
+msgid "plot_recap_offer_title"
+msgstr "С возвращением!"
+
+msgid "plot_recap_offer_yes"
+msgstr "Показать пересказ"
+
+msgid "plot_recap_position"
+msgstr "До страницы %d из %d"
+
+msgid "plot_recap_position_short"
+msgstr "До страницы %d"
+
+msgid "plot_recap_regenerate"
+msgstr "Создать заново"
+
+msgid "plot_recap_text_only_note"
+msgstr "Совет: загрузите данные X-Ray для этой книги, чтобы пересказ использовал полную хронологию глав, а не только последние прочитанные страницы."
+
+msgid "plot_recap_title"
+msgstr "Сюжет до текущего места"
+
+msgid "plot_recap_too_early"
+msgstr "Вы только начали эту книгу. Пересказывать пока нечего."
+

@@ -1,0 +1,88 @@
+msgid ""
+msgstr ""
+"Language-Team: Serbian\n"
+"Language: sr\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "menu_plot_recap"
+msgstr "Радња до сада (резиме ВИ)"
+
+msgid "menu_plot_recap_settings"
+msgstr "Радња до сада (резиме ВИ)"
+
+msgid "plot_recap_auto_about"
+msgstr "Када отворите књигу (или пробудите уређај) након дуже паузе у читању, X-Ray ће понудити кратак резиме радње помоћу ВИ до места где сте стали.\n\nНишта се не шаље ВИ без вашег пристанка. Сваки резиме користи [B]један[/B] позив ВИ API-ја."
+
+msgid "plot_recap_auto_after_1_day"
+msgstr "После 1 дана паузе"
+
+msgid "plot_recap_auto_after_days"
+msgstr "После паузе (дана: %d)"
+
+msgid "plot_recap_auto_notice"
+msgstr "Када се вратите књизи након паузе од %d или више дана, X-Ray ће понудити кратак резиме досадашње радње помоћу ВИ. Ништа се не шаље ВИ без вашег пристанка.\n\nОво можете променити или искључити у:\n%s"
+
+msgid "plot_recap_auto_notice_change"
+msgstr "Промени подешавање"
+
+msgid "plot_recap_auto_off"
+msgstr "Никад (само из менија)"
+
+msgid "plot_recap_auto_title"
+msgstr "Понуди резиме након паузе"
+
+msgid "plot_recap_generating"
+msgstr "Пишем резиме досадашње радње…"
+
+msgid "plot_recap_length_about"
+msgstr "Одређује дужину резимеа ВИ. Дужи резимеи обухватају више споредних токова, али се генеришу нешто дуже."
+
+msgid "plot_recap_length_long"
+msgstr "Детаљан (6-8 пасуса)"
+
+msgid "plot_recap_length_medium"
+msgstr "Средњи (3-4 пасуса)"
+
+msgid "plot_recap_length_short"
+msgstr "Кратак (1 пасус)"
+
+msgid "plot_recap_length_title"
+msgstr "Дужина резимеа"
+
+msgid "plot_recap_no_text"
+msgstr "Није могуће прочитати текст ове књиге за резиме."
+
+msgid "plot_recap_offer_disable"
+msgstr "Не питај више"
+
+msgid "plot_recap_offer_no"
+msgstr "Не, хвала"
+
+msgid "plot_recap_offer_text"
+msgstr "Нисте читали ову књигу већ %d дана. Желите ли кратак резиме досадашње радње?"
+
+msgid "plot_recap_offer_title"
+msgstr "Добро дошли назад!"
+
+msgid "plot_recap_offer_yes"
+msgstr "Прикажи резиме"
+
+msgid "plot_recap_position"
+msgstr "До стране %d од %d"
+
+msgid "plot_recap_position_short"
+msgstr "До стране %d"
+
+msgid "plot_recap_regenerate"
+msgstr "Генериши поново"
+
+msgid "plot_recap_text_only_note"
+msgstr "Савет: преузмите X-Ray податке за ову књигу како би резиме користио целу хронологију поглавља, а не само недавно прочитане стране."
+
+msgid "plot_recap_title"
+msgstr "Радња до сада"
+
+msgid "plot_recap_too_early"
+msgstr "Тек сте почели ову књигу. Још нема шта да се резимира."
+

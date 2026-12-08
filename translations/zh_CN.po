@@ -1,0 +1,88 @@
+msgid ""
+msgstr ""
+"Language-Team: Chinese (Simplified)\n"
+"Language: zh_CN\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "menu_plot_recap"
+msgstr "前情提要（AI 摘要）"
+
+msgid "menu_plot_recap_settings"
+msgstr "前情提要（AI 摘要）"
+
+msgid "plot_recap_auto_about"
+msgstr "当你在较长时间未阅读后打开一本书（或唤醒设备）时，X-Ray 会提供一份截至你上次停下位置的简短 AI 剧情摘要。\n\n未经你同意，不会向 AI 发送任何内容。每次摘要使用 [B]一次[/B] AI API 调用。"
+
+msgid "plot_recap_auto_after_1_day"
+msgstr "间隔 1 天后"
+
+msgid "plot_recap_auto_after_days"
+msgstr "间隔 %d 天后"
+
+msgid "plot_recap_auto_notice"
+msgstr "当你在间隔 %d 天或更久后回到一本书时，X-Ray 会提供一份简短的 AI 前情提要。未经你同意，不会向 AI 发送任何内容。\n\n如需更改或关闭，请前往：\n%s"
+
+msgid "plot_recap_auto_notice_change"
+msgstr "更改设置"
+
+msgid "plot_recap_auto_off"
+msgstr "从不（仅从菜单）"
+
+msgid "plot_recap_auto_title"
+msgstr "间隔后提供前情提要"
+
+msgid "plot_recap_generating"
+msgstr "正在撰写前情提要…"
+
+msgid "plot_recap_length_about"
+msgstr "控制 AI 前情提要的长度。较长的摘要涵盖更多支线情节，但生成时间稍长。"
+
+msgid "plot_recap_length_long"
+msgstr "详细（6-8 段）"
+
+msgid "plot_recap_length_medium"
+msgstr "中等（3-4 段）"
+
+msgid "plot_recap_length_short"
+msgstr "简短（1 段）"
+
+msgid "plot_recap_length_title"
+msgstr "摘要长度"
+
+msgid "plot_recap_no_text"
+msgstr "无法从本书读取可供摘要的文本。"
+
+msgid "plot_recap_offer_disable"
+msgstr "不再询问"
+
+msgid "plot_recap_offer_no"
+msgstr "不用了"
+
+msgid "plot_recap_offer_text"
+msgstr "你已有 %d 天没有阅读这本书了。需要看看前情提要吗？"
+
+msgid "plot_recap_offer_title"
+msgstr "欢迎回来！"
+
+msgid "plot_recap_offer_yes"
+msgstr "显示摘要"
+
+msgid "plot_recap_position"
+msgstr "截至第 %d 页（共 %d 页）"
+
+msgid "plot_recap_position_short"
+msgstr "截至第 %d 页"
+
+msgid "plot_recap_regenerate"
+msgstr "重新生成"
+
+msgid "plot_recap_text_only_note"
+msgstr "提示：获取本书的 X-Ray 数据后，摘要将使用完整的章节时间线，而不仅仅是最近阅读的页面。"
+
+msgid "plot_recap_title"
+msgstr "前情提要"
+
+msgid "plot_recap_too_early"
+msgstr "你才刚开始读这本书，暂时没有可摘要的内容。"
+

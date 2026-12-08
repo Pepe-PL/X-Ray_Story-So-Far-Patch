@@ -1,0 +1,88 @@
+msgid ""
+msgstr ""
+"Language-Team: Malay\n"
+"Language: ms\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "menu_plot_recap"
+msgstr "Cerita Setakat Ini (Ringkasan AI)"
+
+msgid "menu_plot_recap_settings"
+msgstr "Cerita Setakat Ini (Ringkasan AI)"
+
+msgid "plot_recap_auto_about"
+msgstr "Apabila anda membuka buku (atau membangunkan peranti) selepas lama tidak membaca, X-Ray menawarkan ringkasan AI ringkas tentang cerita sehingga tempat anda berhenti.\n\nTiada apa-apa dihantar kepada AI tanpa persetujuan anda. Setiap ringkasan menggunakan [B]satu[/B] panggilan API AI."
+
+msgid "plot_recap_auto_after_1_day"
+msgstr "Selepas rehat 1 hari"
+
+msgid "plot_recap_auto_after_days"
+msgstr "Selepas rehat %d hari"
+
+msgid "plot_recap_auto_notice"
+msgstr "Apabila anda kembali ke sebuah buku selepas rehat %d hari atau lebih, X-Ray menawarkan ringkasan AI ringkas tentang cerita setakat ini. Tiada apa-apa dihantar kepada AI tanpa persetujuan anda.\n\nUntuk menukar atau mematikannya, pergi ke:\n%s"
+
+msgid "plot_recap_auto_notice_change"
+msgstr "Tukar tetapan"
+
+msgid "plot_recap_auto_off"
+msgstr "Tidak sekali-kali (menu sahaja)"
+
+msgid "plot_recap_auto_title"
+msgstr "Tawarkan Ringkasan Selepas Rehat"
+
+msgid "plot_recap_generating"
+msgstr "Sedang menulis cerita setakat ini…"
+
+msgid "plot_recap_length_about"
+msgstr "Menentukan panjang ringkasan AI. Ringkasan yang lebih panjang merangkumi lebih banyak plot sampingan tetapi mengambil masa sedikit lebih lama."
+
+msgid "plot_recap_length_long"
+msgstr "Terperinci (6-8 perenggan)"
+
+msgid "plot_recap_length_medium"
+msgstr "Sederhana (3-4 perenggan)"
+
+msgid "plot_recap_length_short"
+msgstr "Pendek (1 perenggan)"
+
+msgid "plot_recap_length_title"
+msgstr "Panjang Ringkasan"
+
+msgid "plot_recap_no_text"
+msgstr "Tidak dapat membaca teks daripada buku ini untuk diringkaskan."
+
+msgid "plot_recap_offer_disable"
+msgstr "Jangan tanya lagi"
+
+msgid "plot_recap_offer_no"
+msgstr "Tidak, terima kasih"
+
+msgid "plot_recap_offer_text"
+msgstr "Anda tidak membaca buku ini selama %d hari. Mahu ringkasan pendek cerita setakat ini?"
+
+msgid "plot_recap_offer_title"
+msgstr "Selamat kembali!"
+
+msgid "plot_recap_offer_yes"
+msgstr "Tunjukkan ringkasan"
+
+msgid "plot_recap_position"
+msgstr "Sehingga halaman %d daripada %d"
+
+msgid "plot_recap_position_short"
+msgstr "Sehingga halaman %d"
+
+msgid "plot_recap_regenerate"
+msgstr "Jana semula"
+
+msgid "plot_recap_text_only_note"
+msgstr "Petua: dapatkan data X-Ray untuk buku ini supaya ringkasan menggunakan garis masa bab yang lengkap, bukan hanya halaman yang terakhir dibaca."
+
+msgid "plot_recap_title"
+msgstr "Cerita Setakat Ini"
+
+msgid "plot_recap_too_early"
+msgstr "Anda baru sahaja mula membaca buku ini. Belum ada apa-apa untuk diringkaskan."
+

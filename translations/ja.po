@@ -1,0 +1,88 @@
+msgid ""
+msgstr ""
+"Language-Team: Japanese\n"
+"Language: ja\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "menu_plot_recap"
+msgstr "これまでのあらすじ（AI要約）"
+
+msgid "menu_plot_recap_settings"
+msgstr "これまでのあらすじ（AI要約）"
+
+msgid "plot_recap_auto_about"
+msgstr "しばらく読んでいなかった本を開いたとき（またはデバイスを復帰させたとき）、X-Rayが中断した位置までのあらすじをAIで短くまとめて提案します。\n\n同意するまでAIには何も送信されません。要約1回につきAI APIを[B]1回[/B]使用します。"
+
+msgid "plot_recap_auto_after_1_day"
+msgstr "1日空いたら"
+
+msgid "plot_recap_auto_after_days"
+msgstr "%d日空いたら"
+
+msgid "plot_recap_auto_notice"
+msgstr "%d日以上間隔が空いてから本に戻ると、X-Rayがこれまでのあらすじを短くまとめたAI要約を提案します。同意するまでAIには何も送信されません。\n\n変更またはオフにするには次を開いてください：\n%s"
+
+msgid "plot_recap_auto_notice_change"
+msgstr "設定を変更"
+
+msgid "plot_recap_auto_off"
+msgstr "提案しない（メニューのみ）"
+
+msgid "plot_recap_auto_title"
+msgstr "間隔が空いたらあらすじを提案"
+
+msgid "plot_recap_generating"
+msgstr "これまでのあらすじを作成中…"
+
+msgid "plot_recap_length_about"
+msgstr "AIあらすじの長さを設定します。長いほど多くのサブプロットを扱いますが、生成に少し時間がかかります。"
+
+msgid "plot_recap_length_long"
+msgstr "詳細（6〜8段落）"
+
+msgid "plot_recap_length_medium"
+msgstr "標準（3〜4段落）"
+
+msgid "plot_recap_length_short"
+msgstr "短め（1段落）"
+
+msgid "plot_recap_length_title"
+msgstr "あらすじの長さ"
+
+msgid "plot_recap_no_text"
+msgstr "この本から要約するテキストを読み取れませんでした。"
+
+msgid "plot_recap_offer_disable"
+msgstr "今後表示しない"
+
+msgid "plot_recap_offer_no"
+msgstr "結構です"
+
+msgid "plot_recap_offer_text"
+msgstr "この本を%d日間読んでいません。これまでのあらすじを確認しますか？"
+
+msgid "plot_recap_offer_title"
+msgstr "おかえりなさい！"
+
+msgid "plot_recap_offer_yes"
+msgstr "あらすじを表示"
+
+msgid "plot_recap_position"
+msgstr "%dページまで（全%dページ）"
+
+msgid "plot_recap_position_short"
+msgstr "%dページまで"
+
+msgid "plot_recap_regenerate"
+msgstr "再生成"
+
+msgid "plot_recap_text_only_note"
+msgstr "ヒント：この本のX-Rayデータを取得すると、直近のページだけでなく章ごとの年表全体を使ってあらすじを作成できます。"
+
+msgid "plot_recap_title"
+msgstr "これまでのあらすじ"
+
+msgid "plot_recap_too_early"
+msgstr "この本は読み始めたばかりです。まだまとめる内容がありません。"
+

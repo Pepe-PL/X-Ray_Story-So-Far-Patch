@@ -1,0 +1,88 @@
+msgid ""
+msgstr ""
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "menu_plot_recap"
+msgstr "القصة حتى الآن (ملخص بالذكاء الاصطناعي)"
+
+msgid "menu_plot_recap_settings"
+msgstr "القصة حتى الآن (ملخص بالذكاء الاصطناعي)"
+
+msgid "plot_recap_auto_about"
+msgstr "عند فتح كتاب (أو إيقاظ جهازك) بعد انقطاع طويل عن القراءة، يعرض X-Ray ملخصاً قصيراً بالذكاء الاصطناعي للقصة حتى الموضع الذي توقفت عنده.\n\nلا يُرسل أي شيء إلى الذكاء الاصطناعي دون موافقتك. يستخدم كل ملخص [B]طلباً واحداً[/B] لواجهة API الذكاء الاصطناعي."
+
+msgid "plot_recap_auto_after_1_day"
+msgstr "بعد انقطاع يوم واحد"
+
+msgid "plot_recap_auto_after_days"
+msgstr "بعد انقطاع %d أيام"
+
+msgid "plot_recap_auto_notice"
+msgstr "عندما تعود إلى كتاب بعد انقطاع لمدة %d أيام أو أكثر، يعرض X-Ray ملخصاً قصيراً بالذكاء الاصطناعي للقصة حتى الآن. لا يُرسل أي شيء إلى الذكاء الاصطناعي دون موافقتك.\n\nلتغيير ذلك أو إيقافه، انتقل إلى:\n%s"
+
+msgid "plot_recap_auto_notice_change"
+msgstr "تغيير الإعداد"
+
+msgid "plot_recap_auto_off"
+msgstr "أبداً (من القائمة فقط)"
+
+msgid "plot_recap_auto_title"
+msgstr "عرض ملخص بعد الانقطاع"
+
+msgid "plot_recap_generating"
+msgstr "جارٍ كتابة القصة حتى الآن…"
+
+msgid "plot_recap_length_about"
+msgstr "يتحكم في طول ملخص الذكاء الاصطناعي. تغطي الملخصات الأطول المزيد من الحبكات الجانبية لكنها تستغرق وقتاً أطول قليلاً."
+
+msgid "plot_recap_length_long"
+msgstr "مفصّل (6-8 فقرات)"
+
+msgid "plot_recap_length_medium"
+msgstr "متوسط (3-4 فقرات)"
+
+msgid "plot_recap_length_short"
+msgstr "قصير (فقرة واحدة)"
+
+msgid "plot_recap_length_title"
+msgstr "طول الملخص"
+
+msgid "plot_recap_no_text"
+msgstr "تعذّرت قراءة أي نص من هذا الكتاب لتلخيصه."
+
+msgid "plot_recap_offer_disable"
+msgstr "لا تسألني مجدداً"
+
+msgid "plot_recap_offer_no"
+msgstr "لا، شكراً"
+
+msgid "plot_recap_offer_text"
+msgstr "لم تقرأ هذا الكتاب منذ %d أيام. هل تريد ملخصاً سريعاً للقصة حتى الآن؟"
+
+msgid "plot_recap_offer_title"
+msgstr "مرحباً بعودتك!"
+
+msgid "plot_recap_offer_yes"
+msgstr "عرض الملخص"
+
+msgid "plot_recap_position"
+msgstr "حتى الصفحة %d من %d"
+
+msgid "plot_recap_position_short"
+msgstr "حتى الصفحة %d"
+
+msgid "plot_recap_regenerate"
+msgstr "إعادة الإنشاء"
+
+msgid "plot_recap_text_only_note"
+msgstr "نصيحة: اجلب بيانات X-Ray لهذا الكتاب ليستخدم الملخص الخط الزمني الكامل للفصول، وليس الصفحات الأخيرة فقط."
+
+msgid "plot_recap_title"
+msgstr "القصة حتى الآن"
+
+msgid "plot_recap_too_early"
+msgstr "لقد بدأت هذا الكتاب للتو. لا يوجد ما يُلخّص بعد."
+
