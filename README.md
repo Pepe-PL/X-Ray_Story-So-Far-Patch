@@ -10,8 +10,9 @@
 [![X-Ray plugin](https://img.shields.io/badge/X--Ray-26.12.5--beta-orange?style=flat-square)](https://github.com/ultimatejimmy/xray.koplugin)
 [![Lua](https://img.shields.io/badge/Lua-LuaJIT-2C2D72?style=flat-square&logo=lua&logoColor=white)](2-xray-story-so-far.lua)
 [![Languages](https://img.shields.io/badge/languages-20-brightgreen?style=flat-square)](translations)
+[![Latest release](https://img.shields.io/github/v/release/Pepe-PL/X-Ray_Story-So-Far-Patch?style=flat-square&label=release)](https://github.com/Pepe-PL/X-Ray_Story-So-Far-Patch/releases/latest)
 
-[![Download the patch](https://img.shields.io/badge/⬇_Download-2--xray--story--so--far.lua-2ea44f?style=for-the-badge)](https://raw.githubusercontent.com/Pepe-PL/X-Ray_Story-So-Far-Patch/main/2-xray-story-so-far.lua)
+[![Download the patch](https://img.shields.io/badge/⬇_Download-2--xray--story--so--far.lua-2ea44f?style=for-the-badge)](https://github.com/Pepe-PL/X-Ray_Story-So-Far-Patch/releases/latest/download/2-xray-story-so-far.lua)
 
 **English** · [Polskie README](README.pl.md)
 
@@ -57,7 +58,7 @@ flowchart LR
 - KOReader with user patch support for plugins (`userpatch.registerPatchPluginFunc`, which current versions have);
 - the [X-Ray plugin](https://github.com/ultimatejimmy/xray.koplugin) with an AI API key configured.
 
-1. **Download** [`2-xray-story-so-far.lua`](https://raw.githubusercontent.com/Pepe-PL/X-Ray_Story-So-Far-Patch/main/2-xray-story-so-far.lua) (right-click → *Save link as…*).
+1. **Download** [`2-xray-story-so-far.lua`](https://github.com/Pepe-PL/X-Ray_Story-So-Far-Patch/releases/latest/download/2-xray-story-so-far.lua) from the [latest release](https://github.com/Pepe-PL/X-Ray_Story-So-Far-Patch/releases/latest). The release also has a ZIP with the README files and the license.
 2. **Copy** it to the `patches` folder inside your KOReader folder. Create the folder if it doesn't exist.
 
    | Device | Folder |
