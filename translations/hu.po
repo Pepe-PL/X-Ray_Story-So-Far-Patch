@@ -1,0 +1,88 @@
+msgid ""
+msgstr ""
+"Language-Team: Hungarian\n"
+"Language: hu\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "menu_plot_recap"
+msgstr "A történet eddig (MI-összefoglaló)"
+
+msgid "menu_plot_recap_settings"
+msgstr "A történet eddig (MI-összefoglaló)"
+
+msgid "plot_recap_auto_about"
+msgstr "Ha hosszabb olvasási szünet után nyitsz meg egy könyvet (vagy ébreszted fel az eszközt), az X-Ray felajánl egy rövid MI-összefoglalót a történetről addig, ahol abbahagytad.\n\nSemmi sem kerül elküldésre az MI-nek a beleegyezésed nélkül. Minden összefoglaló [B]egy[/B] MI API-hívást használ."
+
+msgid "plot_recap_auto_after_1_day"
+msgstr "1 nap szünet után"
+
+msgid "plot_recap_auto_after_days"
+msgstr "%d nap szünet után"
+
+msgid "plot_recap_auto_notice"
+msgstr "Ha legalább %d napos szünet után térsz vissza egy könyvhöz, az X-Ray felajánl egy rövid MI-összefoglalót az eddigi történetről. Semmi sem kerül elküldésre az MI-nek a beleegyezésed nélkül.\n\nEzt itt módosíthatod vagy kapcsolhatod ki:\n%s"
+
+msgid "plot_recap_auto_notice_change"
+msgstr "Beállítás módosítása"
+
+msgid "plot_recap_auto_off"
+msgstr "Soha (csak a menüből)"
+
+msgid "plot_recap_auto_title"
+msgstr "Összefoglaló felajánlása szünet után"
+
+msgid "plot_recap_generating"
+msgstr "Az eddigi történet összefoglalása…"
+
+msgid "plot_recap_length_about"
+msgstr "Meghatározza az MI-összefoglaló hosszát. A hosszabb összefoglalók több mellékszálat fednek le, de kicsit tovább tart az elkészítésük."
+
+msgid "plot_recap_length_long"
+msgstr "Részletes (6-8 bekezdés)"
+
+msgid "plot_recap_length_medium"
+msgstr "Közepes (3-4 bekezdés)"
+
+msgid "plot_recap_length_short"
+msgstr "Rövid (1 bekezdés)"
+
+msgid "plot_recap_length_title"
+msgstr "Összefoglaló hossza"
+
+msgid "plot_recap_no_text"
+msgstr "Nem sikerült szöveget beolvasni ebből a könyvből az összefoglaláshoz."
+
+msgid "plot_recap_offer_disable"
+msgstr "Ne kérdezze újra"
+
+msgid "plot_recap_offer_no"
+msgstr "Köszönöm, nem"
+
+msgid "plot_recap_offer_text"
+msgstr "%d napja nem olvastad ezt a könyvet. Szeretnél egy rövid összefoglalót az eddigi történetről?"
+
+msgid "plot_recap_offer_title"
+msgstr "Üdv újra!"
+
+msgid "plot_recap_offer_yes"
+msgstr "Összefoglaló megjelenítése"
+
+msgid "plot_recap_position"
+msgstr "A(z) %d. oldalig (összesen %d)"
+
+msgid "plot_recap_position_short"
+msgstr "A(z) %d. oldalig"
+
+msgid "plot_recap_regenerate"
+msgstr "Újragenerálás"
+
+msgid "plot_recap_text_only_note"
+msgstr "Tipp: töltsd le az X-Ray adatokat ehhez a könyvhöz, hogy az összefoglaló a fejezetek teljes idővonalát használja, ne csak a legutóbb olvasott oldalakat."
+
+msgid "plot_recap_title"
+msgstr "A történet eddig"
+
+msgid "plot_recap_too_early"
+msgstr "Még csak most kezdted el ezt a könyvet. Egyelőre nincs mit összefoglalni."
+

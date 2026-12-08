@@ -1,0 +1,88 @@
+msgid ""
+msgstr ""
+"Language-Team: Dutch\n"
+"Language: nl\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "menu_plot_recap"
+msgstr "Het verhaal tot nu toe (AI-samenvatting)"
+
+msgid "menu_plot_recap_settings"
+msgstr "Het verhaal tot nu toe (AI-samenvatting)"
+
+msgid "plot_recap_auto_about"
+msgstr "Als je een boek opent (of je apparaat wekt) na een lange leespauze, biedt X-Ray een korte AI-samenvatting aan van het verhaal tot waar je gebleven was.\n\nEr wordt niets naar de AI gestuurd zonder jouw toestemming. Elke samenvatting kost [B]één[/B] AI-API-aanroep."
+
+msgid "plot_recap_auto_after_1_day"
+msgstr "Na 1 dag pauze"
+
+msgid "plot_recap_auto_after_days"
+msgstr "Na %d dagen pauze"
+
+msgid "plot_recap_auto_notice"
+msgstr "Als je na een pauze van %d dagen of langer terugkeert naar een boek, biedt X-Ray een korte AI-samenvatting aan van het verhaal tot nu toe. Er wordt niets naar de AI gestuurd zonder jouw toestemming.\n\nJe kunt dit wijzigen of uitschakelen via:\n%s"
+
+msgid "plot_recap_auto_notice_change"
+msgstr "Instelling wijzigen"
+
+msgid "plot_recap_auto_off"
+msgstr "Nooit (alleen via menu)"
+
+msgid "plot_recap_auto_title"
+msgstr "Samenvatting aanbieden na pauze"
+
+msgid "plot_recap_generating"
+msgstr "Het verhaal tot nu toe wordt geschreven…"
+
+msgid "plot_recap_length_about"
+msgstr "Bepaalt hoe lang de AI-samenvatting is. Langere samenvattingen behandelen meer zijplots, maar duren iets langer."
+
+msgid "plot_recap_length_long"
+msgstr "Uitgebreid (6-8 alinea's)"
+
+msgid "plot_recap_length_medium"
+msgstr "Gemiddeld (3-4 alinea's)"
+
+msgid "plot_recap_length_short"
+msgstr "Kort (1 alinea)"
+
+msgid "plot_recap_length_title"
+msgstr "Lengte van samenvatting"
+
+msgid "plot_recap_no_text"
+msgstr "Er kon geen tekst uit dit boek worden gelezen om samen te vatten."
+
+msgid "plot_recap_offer_disable"
+msgstr "Niet meer vragen"
+
+msgid "plot_recap_offer_no"
+msgstr "Nee, bedankt"
+
+msgid "plot_recap_offer_text"
+msgstr "Je hebt dit boek al %d dagen niet gelezen. Wil je een korte samenvatting van het verhaal tot nu toe?"
+
+msgid "plot_recap_offer_title"
+msgstr "Welkom terug!"
+
+msgid "plot_recap_offer_yes"
+msgstr "Samenvatting tonen"
+
+msgid "plot_recap_position"
+msgstr "Tot pagina %d van %d"
+
+msgid "plot_recap_position_short"
+msgstr "Tot pagina %d"
+
+msgid "plot_recap_regenerate"
+msgstr "Opnieuw genereren"
+
+msgid "plot_recap_text_only_note"
+msgstr "Tip: haal de X-Ray-gegevens voor dit boek op, zodat de samenvatting de volledige hoofdstuktijdlijn gebruikt en niet alleen de laatst gelezen pagina's."
+
+msgid "plot_recap_title"
+msgstr "Het verhaal tot nu toe"
+
+msgid "plot_recap_too_early"
+msgstr "Je bent net aan dit boek begonnen. Er valt nog niets samen te vatten."
+

@@ -1,0 +1,88 @@
+msgid ""
+msgstr ""
+"Language-Team: Polish\n"
+"Language: pl\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "menu_plot_recap"
+msgstr "Fabuła do tej pory (skrót AI)"
+
+msgid "menu_plot_recap_settings"
+msgstr "Fabuła do tej pory (skrót AI)"
+
+msgid "plot_recap_auto_about"
+msgstr "Gdy otworzysz książkę (lub wybudzisz czytnik) po dłuższej przerwie w czytaniu, X-Ray zaproponuje krótki skrót fabuły AI do miejsca, w którym skończyłeś.\n\nNic nie jest wysyłane do AI, dopóki nie wyrazisz zgody. Każdy skrót to [B]jedno[/B] zapytanie do API AI."
+
+msgid "plot_recap_auto_after_1_day"
+msgstr "Po 1 dniu przerwy"
+
+msgid "plot_recap_auto_after_days"
+msgstr "Po %d dniach przerwy"
+
+msgid "plot_recap_auto_notice"
+msgstr "Gdy wrócisz do książki po przerwie trwającej co najmniej %d dni, X-Ray zaproponuje krótki skrót dotychczasowej fabuły AI. Nic nie jest wysyłane do AI, dopóki nie wyrazisz zgody.\n\nAby to zmienić lub wyłączyć, przejdź do:\n%s"
+
+msgid "plot_recap_auto_notice_change"
+msgstr "Zmień ustawienie"
+
+msgid "plot_recap_auto_off"
+msgstr "Nigdy (tylko z menu)"
+
+msgid "plot_recap_auto_title"
+msgstr "Proponuj skrót po przerwie"
+
+msgid "plot_recap_generating"
+msgstr "Piszę skrót dotychczasowej fabuły…"
+
+msgid "plot_recap_length_about"
+msgstr "Określa długość skrótu fabuły AI. Dłuższe skróty obejmują więcej wątków pobocznych, ale generują się nieco dłużej."
+
+msgid "plot_recap_length_long"
+msgstr "Szczegółowy (6-8 akapitów)"
+
+msgid "plot_recap_length_medium"
+msgstr "Średni (3-4 akapity)"
+
+msgid "plot_recap_length_short"
+msgstr "Krótki (1 akapit)"
+
+msgid "plot_recap_length_title"
+msgstr "Długość skrótu"
+
+msgid "plot_recap_no_text"
+msgstr "Nie udało się odczytać tekstu tej książki do streszczenia."
+
+msgid "plot_recap_offer_disable"
+msgstr "Nie pytaj więcej"
+
+msgid "plot_recap_offer_no"
+msgstr "Nie, dziękuję"
+
+msgid "plot_recap_offer_text"
+msgstr "Nie czytałeś tej książki od %d dni. Chcesz krótki skrót dotychczasowej fabuły?"
+
+msgid "plot_recap_offer_title"
+msgstr "Witaj z powrotem!"
+
+msgid "plot_recap_offer_yes"
+msgstr "Pokaż skrót"
+
+msgid "plot_recap_position"
+msgstr "Do strony %d z %d"
+
+msgid "plot_recap_position_short"
+msgstr "Do strony %d"
+
+msgid "plot_recap_regenerate"
+msgstr "Wygeneruj ponownie"
+
+msgid "plot_recap_text_only_note"
+msgstr "Wskazówka: pobierz dane X-Ray dla tej książki, aby skrót korzystał z pełnej osi czasu rozdziałów, a nie tylko z ostatnio przeczytanych stron."
+
+msgid "plot_recap_title"
+msgstr "Fabuła do tej pory"
+
+msgid "plot_recap_too_early"
+msgstr "Dopiero zacząłeś tę książkę. Nie ma jeszcze czego streszczać."
+

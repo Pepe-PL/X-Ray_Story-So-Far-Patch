@@ -1,0 +1,88 @@
+msgid ""
+msgstr ""
+"Language-Team: Turkish\n"
+"Language: tr\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "menu_plot_recap"
+msgstr "Şimdiye Kadarki Hikâye (YZ Özeti)"
+
+msgid "menu_plot_recap_settings"
+msgstr "Şimdiye Kadarki Hikâye (YZ Özeti)"
+
+msgid "plot_recap_auto_about"
+msgstr "Uzun bir okuma arasından sonra bir kitabı açtığınızda (veya cihazınızı uyandırdığınızda), X-Ray kaldığınız yere kadar hikâyenin kısa bir YZ özetini önerir.\n\nSiz onaylamadan YZ'ye hiçbir şey gönderilmez. Her özet [B]bir[/B] YZ API çağrısı kullanır."
+
+msgid "plot_recap_auto_after_1_day"
+msgstr "1 günlük aradan sonra"
+
+msgid "plot_recap_auto_after_days"
+msgstr "%d günlük aradan sonra"
+
+msgid "plot_recap_auto_notice"
+msgstr "Bir kitaba en az %d günlük bir aradan sonra döndüğünüzde, X-Ray şimdiye kadarki hikâyenin kısa bir YZ özetini önerir. Siz onaylamadan YZ'ye hiçbir şey gönderilmez.\n\nBunu değiştirmek veya kapatmak için şuraya gidin:\n%s"
+
+msgid "plot_recap_auto_notice_change"
+msgstr "Ayarı değiştir"
+
+msgid "plot_recap_auto_off"
+msgstr "Asla (yalnızca menüden)"
+
+msgid "plot_recap_auto_title"
+msgstr "Aradan Sonra Özet Öner"
+
+msgid "plot_recap_generating"
+msgstr "Şimdiye kadarki hikâye yazılıyor…"
+
+msgid "plot_recap_length_about"
+msgstr "YZ özetinin uzunluğunu belirler. Daha uzun özetler daha fazla yan olayı kapsar ancak oluşturulması biraz daha uzun sürer."
+
+msgid "plot_recap_length_long"
+msgstr "Ayrıntılı (6-8 paragraf)"
+
+msgid "plot_recap_length_medium"
+msgstr "Orta (3-4 paragraf)"
+
+msgid "plot_recap_length_short"
+msgstr "Kısa (1 paragraf)"
+
+msgid "plot_recap_length_title"
+msgstr "Özet Uzunluğu"
+
+msgid "plot_recap_no_text"
+msgstr "Bu kitaptan özetlenecek metin okunamadı."
+
+msgid "plot_recap_offer_disable"
+msgstr "Bir daha sorma"
+
+msgid "plot_recap_offer_no"
+msgstr "Hayır, teşekkürler"
+
+msgid "plot_recap_offer_text"
+msgstr "Bu kitabı %d gündür okumadınız. Şimdiye kadarki hikâyenin kısa bir özetini ister misiniz?"
+
+msgid "plot_recap_offer_title"
+msgstr "Tekrar hoş geldiniz!"
+
+msgid "plot_recap_offer_yes"
+msgstr "Özeti göster"
+
+msgid "plot_recap_position"
+msgstr "Sayfa %d / %d'e kadar"
+
+msgid "plot_recap_position_short"
+msgstr "Sayfa %d'e kadar"
+
+msgid "plot_recap_regenerate"
+msgstr "Yeniden oluştur"
+
+msgid "plot_recap_text_only_note"
+msgstr "İpucu: Özetin yalnızca son okunan sayfaları değil, tüm bölüm zaman çizelgesini kullanması için bu kitabın X-Ray verilerini getirin."
+
+msgid "plot_recap_title"
+msgstr "Şimdiye Kadarki Hikâye"
+
+msgid "plot_recap_too_early"
+msgstr "Bu kitaba yeni başladınız. Henüz özetlenecek bir şey yok."
+

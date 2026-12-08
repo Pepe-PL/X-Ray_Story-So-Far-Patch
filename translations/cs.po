@@ -1,0 +1,88 @@
+msgid ""
+msgstr ""
+"Language-Team: Czech\n"
+"Language: cs\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "menu_plot_recap"
+msgstr "Děj dosud (shrnutí AI)"
+
+msgid "menu_plot_recap_settings"
+msgstr "Děj dosud (shrnutí AI)"
+
+msgid "plot_recap_auto_about"
+msgstr "Když otevřete knihu (nebo probudíte čtečku) po delší pauze ve čtení, X-Ray nabídne krátké shrnutí děje pomocí AI až do místa, kde jste skončili.\n\nBez vašeho souhlasu se nic neodesílá. Každé shrnutí spotřebuje [B]jedno[/B] volání AI API."
+
+msgid "plot_recap_auto_after_1_day"
+msgstr "Po 1 dni pauzy"
+
+msgid "plot_recap_auto_after_days"
+msgstr "Po %d dnech pauzy"
+
+msgid "plot_recap_auto_notice"
+msgstr "Když se ke knize vrátíte po pauze %d a více dní, X-Ray nabídne krátké shrnutí dosavadního děje pomocí AI. Bez vašeho souhlasu se nic neodesílá.\n\nZměnit nebo vypnout to můžete v:\n%s"
+
+msgid "plot_recap_auto_notice_change"
+msgstr "Změnit nastavení"
+
+msgid "plot_recap_auto_off"
+msgstr "Nikdy (jen z nabídky)"
+
+msgid "plot_recap_auto_title"
+msgstr "Nabídnout shrnutí po pauze"
+
+msgid "plot_recap_generating"
+msgstr "Píšu shrnutí dosavadního děje…"
+
+msgid "plot_recap_length_about"
+msgstr "Určuje délku shrnutí AI. Delší shrnutí pokryjí více vedlejších linií, ale generují se o něco déle."
+
+msgid "plot_recap_length_long"
+msgstr "Podrobné (6-8 odstavců)"
+
+msgid "plot_recap_length_medium"
+msgstr "Střední (3-4 odstavce)"
+
+msgid "plot_recap_length_short"
+msgstr "Krátké (1 odstavec)"
+
+msgid "plot_recap_length_title"
+msgstr "Délka shrnutí"
+
+msgid "plot_recap_no_text"
+msgstr "Z této knihy se nepodařilo načíst žádný text ke shrnutí."
+
+msgid "plot_recap_offer_disable"
+msgstr "Už se neptat"
+
+msgid "plot_recap_offer_no"
+msgstr "Ne, děkuji"
+
+msgid "plot_recap_offer_text"
+msgstr "Tuto knihu jste nečetli %d dní. Chcete krátké shrnutí dosavadního děje?"
+
+msgid "plot_recap_offer_title"
+msgstr "Vítejte zpět!"
+
+msgid "plot_recap_offer_yes"
+msgstr "Zobrazit shrnutí"
+
+msgid "plot_recap_position"
+msgstr "Do strany %d z %d"
+
+msgid "plot_recap_position_short"
+msgstr "Do strany %d"
+
+msgid "plot_recap_regenerate"
+msgstr "Vygenerovat znovu"
+
+msgid "plot_recap_text_only_note"
+msgstr "Tip: stáhněte data X-Ray pro tuto knihu, aby shrnutí využilo celou časovou osu kapitol, nejen naposledy přečtené strany."
+
+msgid "plot_recap_title"
+msgstr "Děj dosud"
+
+msgid "plot_recap_too_early"
+msgstr "Tuto knihu jste teprve začali číst. Zatím není co shrnovat."
+

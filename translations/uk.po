@@ -1,0 +1,88 @@
+msgid ""
+msgstr ""
+"Language-Team: Ukrainian\n"
+"Language: uk\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "menu_plot_recap"
+msgstr "Сюжет дотепер (переказ ШІ)"
+
+msgid "menu_plot_recap_settings"
+msgstr "Сюжет дотепер (переказ ШІ)"
+
+msgid "plot_recap_auto_about"
+msgstr "Коли ви відкриваєте книгу (або виводите пристрій зі сну) після тривалої перерви в читанні, X-Ray запропонує короткий переказ сюжету від ШІ до місця, де ви зупинилися.\n\nБез вашої згоди нічого не надсилається ШІ. Кожен переказ використовує [B]один[/B] запит до API ШІ."
+
+msgid "plot_recap_auto_after_1_day"
+msgstr "Після 1 дня перерви"
+
+msgid "plot_recap_auto_after_days"
+msgstr "Після перерви (днів: %d)"
+
+msgid "plot_recap_auto_notice"
+msgstr "Якщо ви повернетеся до книги після перерви від %d дн., X-Ray запропонує короткий переказ сюжету від ШІ дотепер. Без вашої згоди нічого не надсилається ШІ.\n\nЗмінити або вимкнути це можна тут:\n%s"
+
+msgid "plot_recap_auto_notice_change"
+msgstr "Змінити налаштування"
+
+msgid "plot_recap_auto_off"
+msgstr "Ніколи (лише з меню)"
+
+msgid "plot_recap_auto_title"
+msgstr "Пропонувати переказ після перерви"
+
+msgid "plot_recap_generating"
+msgstr "Пишу переказ сюжету…"
+
+msgid "plot_recap_length_about"
+msgstr "Визначає довжину переказу ШІ. Довші перекази охоплюють більше побічних ліній, але створюються трохи довше."
+
+msgid "plot_recap_length_long"
+msgstr "Докладний (6-8 абзаців)"
+
+msgid "plot_recap_length_medium"
+msgstr "Середній (3-4 абзаци)"
+
+msgid "plot_recap_length_short"
+msgstr "Короткий (1 абзац)"
+
+msgid "plot_recap_length_title"
+msgstr "Довжина переказу"
+
+msgid "plot_recap_no_text"
+msgstr "Не вдалося прочитати текст цієї книги для переказу."
+
+msgid "plot_recap_offer_disable"
+msgstr "Більше не питати"
+
+msgid "plot_recap_offer_no"
+msgstr "Ні, дякую"
+
+msgid "plot_recap_offer_text"
+msgstr "Ви не відкривали цю книгу вже %d дн. Бажаєте короткий переказ сюжету дотепер?"
+
+msgid "plot_recap_offer_title"
+msgstr "З поверненням!"
+
+msgid "plot_recap_offer_yes"
+msgstr "Показати переказ"
+
+msgid "plot_recap_position"
+msgstr "До сторінки %d з %d"
+
+msgid "plot_recap_position_short"
+msgstr "До сторінки %d"
+
+msgid "plot_recap_regenerate"
+msgstr "Створити знову"
+
+msgid "plot_recap_text_only_note"
+msgstr "Порада: завантажте дані X-Ray для цієї книги, щоб переказ використовував повну хронологію розділів, а не лише останні прочитані сторінки."
+
+msgid "plot_recap_title"
+msgstr "Сюжет дотепер"
+
+msgid "plot_recap_too_early"
+msgstr "Ви щойно почали цю книгу. Переказувати поки нічого."
+
